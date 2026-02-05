@@ -2,7 +2,7 @@
 
 Community node cho n8n để làm việc với **Polymarket Gamma API** (các endpoint public).
 
-## Tính năng
+## Tính năng (Gamma API)
 - **Sports**: sports metadata, market types, teams
 - **Tags**: list, get by ID/slug, related relationships/tags
 - **Events**: list, get by ID/slug, tags
@@ -11,6 +11,11 @@ Community node cho n8n để làm việc với **Polymarket Gamma API** (các en
 - **Comments**: list, get by ID, theo user address
 - **Profiles**: public profile theo wallet address
 - **Search**: public search
+
+## Tính năng (CLOB API - Trading)
+- **Market Data**: price, midpoint, orderbook depth
+- **Orders**: create order (signed payload), create batch, cancel (single/batch/all/market), get order, get active orders
+- **Websocket**: market feed config (real-time price feed)
 
 ## Cài đặt
 
@@ -48,6 +53,14 @@ Node có credential **Polymarket Gamma API**.
 - Header: `X-API-KEY`
 - Trường này **optional** (Gamma API phần lớn là public), có thể để trống nếu không cần key.
 
+Node có credential **Polymarket CLOB API** (L2 auth headers):
+- `POLY_API_KEY`
+- `POLY_PASSPHRASE`
+- `POLY_ADDRESS`
+- `POLY_SIGNATURE` + `POLY_TIMESTAMP` (được set tự động hoặc nhập thủ công theo chế độ Signature Mode)
+
+Lưu ý: Tạo order yêu cầu payload đã ký (signed order). Bạn có thể tạo payload này bằng các client chính thức của Polymarket.
+
 ## Phát triển
 ```bash
 npm install
@@ -58,6 +71,7 @@ npm run build
 
 ## Tài liệu API
 - https://docs.polymarket.com/api-reference
+- https://docs.polymarket.com/developers/CLOB/introduction
 
 ## License
 MIT

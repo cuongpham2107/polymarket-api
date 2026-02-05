@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-polymarket-gemma-api",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"description": "n8n community node for Polymarket Gamma API",
 	"license": "MIT",
 	"homepage": "",
@@ -31,10 +31,12 @@
 		"n8nNodesApiVersion": 1,
 		"strict": true,
 		"credentials": [
-			"dist/credentials/PolymarketGammaApi.credentials.js"
+			"dist/credentials/PolymarketGammaApi.credentials.js",
+			"dist/credentials/PolymarketClobApi.credentials.js"
 		],
 		"nodes": [
-			"dist/nodes/PolymarketGamma/PolymarketGamma.node.js"
+			"dist/nodes/PolymarketGamma/PolymarketGamma.node.js",
+			"dist/nodes/PolymarketClob/PolymarketClob.node.js"
 		]
 	},
 	"devDependencies": {
