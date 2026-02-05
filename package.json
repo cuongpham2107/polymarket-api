@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-polymarket-gemma-api",
-	"version": "0.0.2",
+	"version": "0.0.3",
 	"description": "n8n community node for Polymarket Gamma API",
 	"license": "MIT",
 	"homepage": "",
